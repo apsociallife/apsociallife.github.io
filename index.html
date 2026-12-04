@@ -102,12 +102,26 @@
         .donate-message {
             flex: 1 1 67%;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
             text-align: center;
+            gap: 8px;
             font-size: clamp(1.25em, 3.2vw, 2.2em);
             margin: 0;
             line-height: 1.1;
+        }
+
+        .donate-message p {
+            margin: 0;
+        }
+
+        .donate-note {
+            margin: 0;
+            font-size: 0.85rem;
+            font-style: italic;
+            font-weight: normal;
+            line-height: 1.3;
         }
 
         .donate-qr {
@@ -225,9 +239,10 @@
                 target="_blank">Facebook</a>
         </div>
         <div class="donate-row">
-            <p class="donate-message">
-                Did you visit us and want to donate? Scan or click here
-            </p>
+            <div class="donate-message">
+                <p>Did you visit us and want to donate? Scan or click here</p>
+                <p class="donate-note">All donations offset the cost of creating and maintaining the light display</p>
+            </div>
             <a class="donate-qr" href="/donate">
                 <img src="QRCode.png" alt="QR code to donate">
             </a>
