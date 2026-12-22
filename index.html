@@ -7,13 +7,13 @@
     <title>Miracle on 134th Street</title>
     <meta property="og:title" content="Miracle on 134th Street">
     <meta property="og:description"
-        content="Now open for 2026, Miracle on 134th Street is a free walk-through Christmas light experience in Renton, WA. Open every night until 11:00 PM through Jan 3, 2027... including Christmas Eve and Christmas.">
+        content="Closed Tuesday, Dec 22 due to power outage and snow. Miracle on 134th Street is a free walk-through Christmas light experience in Renton, WA — open most nights until 11:00 PM through Jan 3, 2027.">
     <meta property="og:image" content="https://miracleon134th.st/cover_image.jpg">
     <meta property="og:url" content="https://www.miracleon134th.st">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Miracle on 134th Street">
     <meta name="twitter:description"
-        content="Now open for 2026, Miracle on 134th Street is a free walk-through Christmas light experience in Renton, WA. Open every night until 11:00 PM through Jan 3, 2027... including Christmas Eve and Christmas.">
+        content="Closed Tuesday, Dec 22 due to power outage and snow. Miracle on 134th Street is a free walk-through Christmas light experience in Renton, WA — open most nights until 11:00 PM through Jan 3, 2027.">
     <meta name="twitter:image" content="https://miracleon134th.st/cover_image.jpg">
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
@@ -75,12 +75,31 @@
             object-fit: contain;
         }
 
+        .closure-banner {
+            margin-top: 40px;
+            width: 100%;
+            padding: 20px 16px;
+            text-align: center;
+            font-size: clamp(1.35em, 4vw, 2.25em);
+            font-weight: bold;
+            line-height: 1.25;
+            color: #fff;
+            background: rgba(140, 0, 0, 0.92);
+            border: 3px solid #ffcc00;
+            border-radius: 12px;
+            box-sizing: border-box;
+        }
+
         .announcement {
             margin-top: 60px;
             text-align: center;
             font-size: 2em;
             font-weight: bold;
             color: lightgreen;
+        }
+
+        .announcement.after-closure {
+            margin-top: 24px;
         }
 
         .announcement a {
@@ -174,9 +193,19 @@
                 left: 5px;
             }
 
+            .closure-banner {
+                margin-top: 24px;
+                font-size: 1.25em;
+                padding: 14px 12px;
+            }
+
             .announcement {
                 font-size: 1.5em;
                 margin-top: 30px;
+            }
+
+            .announcement.after-closure {
+                margin-top: 16px;
             }
 
             .description {
@@ -221,7 +250,8 @@
         <div class="header-bottom">
             <img src="WalkThrough.png" alt="Walk Through">
         </div>
-        <div class="announcement">Now open for 2026, Miracle on 134th Street is a free walk-through Christmas light experience in Renton, WA. Open every night until 11:00 PM through Jan 3, 2027... including Christmas Eve and Christmas.</div>
+        <p class="closure-banner" role="status">Closed today, Tuesday, Dec&nbsp;22 — power outage and snow. Sorry for the inconvenience; check Facebook for reopening updates.</p>
+        <div class="announcement after-closure">Now open for 2026, Miracle on 134th Street is a free walk-through Christmas light experience in Renton, WA. Open every night until 11:00&nbsp;PM through Jan&nbsp;3, 2027... including Christmas Eve and Christmas.</div>
         <div class="announcement">
             <a href="https://maps.app.goo.gl/N8nvEhwB6AqE3aiC8" target="_blank">17334 SE 134TH ST</a> in Renton, WA
         </div>
